@@ -274,7 +274,27 @@ Discord: **kadrio** · [GitHub Issues](https://github.com/KadrioS/GearShift/issu
 
 Same mod, same version — every site is updated at the same time.
 
-[![Hexium](https://img.shields.io/badge/Hexium-Download-purple?style=for-the-badge)](https://valheim.hexium.gg/mods/KadrioS/GearShift) [![NexusMods](https://img.shields.io/badge/NexusMods-Download-orange?style=for-the-badge)](https://www.nexusmods.com/valheim/mods/5122)
+[![Thunderstore](https://img.shields.io/badge/Thunderstore-Download-blue?style=for-the-badge)](https://thunderstore.io/c/valheim/p/KadrioS/GearShift/) [![Hexium](https://img.shields.io/badge/Hexium-Download-purple?style=for-the-badge)](https://valheim.hexium.gg/mods/KadrioS/GearShift) [![NexusMods](https://img.shields.io/badge/NexusMods-Download-orange?style=for-the-badge)](https://www.nexusmods.com/valheim/mods/5122)
+
+---
+
+## 📄 Documentation
+
+* [Changelog](CHANGELOG.md) — full version history
+* [Contributing](CONTRIBUTING.md) — translations, bug reports and building from source
+* [License](LICENSE) — MIT
+
+### Building From Source
+
+Requires the .NET SDK 10 or newer and a Valheim install with BepInEx: the mod compiles against the game's own assemblies.
+
+```powershell
+dotnet restore .\GearShift.slnx --locked-mode
+dotnet build .\GearShift.slnx -c Release --no-restore
+dotnet test .\GearShift.slnx -c Release --no-restore
+```
+
+The output is `src/GearShift/bin/Release/net472/GearShift.dll` and `GearShift.Core.dll`. If Valheim or BepInEx is not in the default Steam location, [`Directory.Build.props`](Directory.Build.props) shows how to point the build at yours.
 
 ---
 
