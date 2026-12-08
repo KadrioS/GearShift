@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RollForward>LatestMajor</RollForward>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\GearShift.Core\GearShift.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The mod's embedded translation files, read by TranslationFilesTests. -->
+    <None Include="..\..\src\GearShift\Translations\*.json" Link="Translations\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="[17.12.0]" />
+    <PackageReference Include="xunit" Version="[2.9.2]" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="[2.8.2]" />
+  </ItemGroup>
+</Project>

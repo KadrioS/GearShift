@@ -1,0 +1,10 @@
+{
+    "name": "GearShift",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/KadrioS/GearShift",
+    "description": "Swap your whole armor set with one key. Save gear loadouts for the frost, the swamp or the boss and change outfits in one go, with the game's own equip animation. Equipment sets with per-set hotkeys, server rules, 36 languages.",
+    "dependencies": [
+        "denikson-BepInExPack_Valheim-5.4.2360",
+        "ValheimModding-Jotunn-2.30.2"
+    ]
+}

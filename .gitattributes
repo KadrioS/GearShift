@@ -1,0 +1,8 @@
+# Text files are stored normalized and checked out with CRLF (the toolchain is Windows-only).
+* text=auto eol=crlf
+
+*.png binary
+*.jpg binary
+*.gif binary
+*.dll binary
+*.zip binary

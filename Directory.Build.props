@@ -1,0 +1,42 @@
+<Project>
+  <!--
+    Valheim and BepInEx locations. A standard Steam install with BepInEx in the game folder is
+    assumed. If yours differs, do ONE of these:
+
+      1. Create "Directory.Build.props.user" next to this file (git-ignored):
+
+           <Project>
+             <PropertyGroup>
+               <ValheimDir>D:\Games\Valheim</ValheimDir>
+               <BepInExCoreDir>D:\Mods\MyProfile\BepInEx\core</BepInExCoreDir>
+             </PropertyGroup>
+           </Project>
+
+      2. Or set the VALHEIM_DIR environment variable.
+
+      3. Or pass it on the command line:
+           dotnet build -p:ValheimDir="D:\Games\Valheim" -p:BepInExCoreDir="D:\...\BepInEx\core"
+
+    A mod manager profile (r2modman, Gale) keeps BepInEx in the profile folder, not the game
+    folder: point BepInExCoreDir at that profile's BepInEx\core.
+  -->
+
+  <!-- Imported first: the derived paths below are built from ValheimDir. -->
+  <Import Project="$(MSBuildThisFileDirectory)Directory.Build.props.user"
+          Condition="Exists('$(MSBuildThisFileDirectory)Directory.Build.props.user')" />
+
+  <PropertyGroup>
+    <ValheimDir Condition="'$(ValheimDir)' == '' AND '$(VALHEIM_DIR)' != ''">$(VALHEIM_DIR)</ValheimDir>
+    <ValheimDir Condition="'$(ValheimDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Valheim</ValheimDir>
+    <ValheimManagedDir Condition="'$(ValheimManagedDir)' == ''">$(ValheimDir)\valheim_Data\Managed</ValheimManagedDir>
+    <BepInExCoreDir Condition="'$(BepInExCoreDir)' == ''">$(ValheimDir)\BepInEx\core</BepInExCoreDir>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <Deterministic>true</Deterministic>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "dependencies": {
+    ".NETFramework,Version=v4.7.2": {
+      "JotunnLib": {
+        "type": "Direct",
+        "requested": "[2.30.2, 2.30.2]",
+        "resolved": "2.30.2",
+        "contentHash": "pOAWQ4MLIA+9Go2e497QnnfxUjVvuXkrrQ4Ia+XYDq8QntNL8QTVvzoFeVTz2ruzGwYxm7GPGJwPTeJSy6YbAA=="
+      },
+      "gearshift.core": {
+        "type": "Project"
+      }
+    }
+  }
+}

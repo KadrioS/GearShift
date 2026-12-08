@@ -1,0 +1,22 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+*.pdb
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+
+# Machine-specific override for the Valheim and BepInEx paths
+Directory.Build.props.user
+
+# Release packages are built locally and attached to GitHub Releases, never committed
+packaging/out/
+*.zip
+
+# OS
+Thumbs.db
+desktop.ini

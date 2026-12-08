@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GearShift.Core/GearShift.Core.csproj" />
+    <Project Path="src/GearShift/GearShift.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GearShift.Core.Tests/GearShift.Core.Tests.csproj" />
+  </Folder>
+</Solution>

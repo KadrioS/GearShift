@@ -1,0 +1,69 @@
+name: Bug report
+description: Report something that is broken or behaving unexpectedly.
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: GearShift version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: install
+    attributes:
+      label: How did you install it?
+      options:
+        - Thunderstore / r2modman
+        - Gale
+        - Hexium
+        - Nexus Mods / Vortex
+        - Manual (GitHub Release)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where were you playing?
+      options:
+        - Single player
+        - Multiplayer, server without GearShift
+        - Dedicated server with GearShift
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Save a set with Copy equipped
+        2. Press H
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: log
+    attributes:
+      label: BepInEx log
+      description: >
+        Attach or paste `BepInEx/LogOutput.log`. Setting `EnableDebugLogging = true` in the config's Debug
+        section before you reproduce it makes the log much more useful.
+      render: text
+
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: Other mods installed
+      description: Especially mods that add equipment slots (ExtraSlots and the like), change the inventory screen, or add armor.
